@@ -7,7 +7,7 @@ interface PageShellProps {
 
 export default function PageShell({ children }: PageShellProps) {
   return (
-    <div className="flex min-h-screen w-full max-w-[100vw] overflow-x-hidden">
+    <div className="flex min-h-screen w-full max-w-[100vw] overflow-x-clip">
       <Sidebar />
       <main className="ml-0 lg:ml-[270px] min-w-0 flex-1 text-white flex flex-col">
         {children}

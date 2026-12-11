@@ -220,7 +220,6 @@ export const projects: Project[] = [
     longDescription:
       "Orbitron is a real-time 3D visualization platform that renders thousands of satellites and debris objects on an interactive globe using orbital mechanics and continuous position updates. The system integrates live TLE datasets and optimizes rendering pipelines to maintain smooth interactive frame rates under continuous motion.",
     image: "/projects/orbitron.png",
-    imageFit: "contain",
     highlights: [
       "Rendered 1,000+ satellites and debris objects in real time",
       "Integrated CelesTrak TLE datasets for orbital trajectory computation",
@@ -281,7 +280,6 @@ export const projects: Project[] = [
     longDescription:
       "Storm is a real-time collaborative brainstorming platform designed to help teams visually organize ideas using a graphical mind-mapping approach. The application enables multiple users to work simultaneously on a single canvas with live updates, structured annotations, and AI-assisted summaries and suggestions. Built as a single-page collaborative workspace, Storm focuses on frictionless ideation, real-time synchronization, and intelligent agenda organization for teams and creative sessions.",
     image: "/projects/storm.png",
-    imageFit: "contain",
     highlights: [
       "Built a fully real-time collaborative workspace with multi-user synchronization",
       "Designed a single-page ideation interface with live graphical annotations and connections",
@@ -313,7 +311,6 @@ export const projects: Project[] = [
     longDescription:
       "This project implements a scalable leaderboard engine in Go with a custom high-performance ranking data structure and efficient update/query patterns. Designed from the ground up for speed, the system uses optimized in-memory data structures to support fast score updates, deterministic rankings, and low latency for real-time applications. This implementation demonstrates deep understanding of performance engineering, custom algorithms, and memory-efficient systems design.",
     image: "/projects/scalable-leaderboard.png",
-    imageFit: "contain",
     highlights: [
       "Built a high-performance leaderboard engine in Go with custom data structures",
       "Optimized in-memory ranking for efficient update and query latencies",
@@ -371,7 +368,6 @@ export const projects: Project[] = [
     longDescription:
       "Thunder is a lightweight desktop code editor built with JavaFX featuring syntax highlighting, multi-file editing, and extensible editor components. The project focuses on editor performance, clean document handling, and modular UI design suitable for future plugin-based extensions.",
     image: "/projects/thunder-code.png",
-    imageFit: "contain",
     highlights: [
       "Implemented syntax highlighting and multi-file editing",
       "Designed modular editor and document management components",
