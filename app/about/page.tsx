@@ -46,38 +46,30 @@ export default function About() {
           <div className="animate-hero animate-hero-delay-1 mb-8 sm:mb-12 max-w-4xl space-y-6 text-base sm:text-lg text-zinc-300 leading-relaxed">
             <p>
               I&apos;m Roshan Sharma, a software engineer and Computer Science
-              undergraduate at Netaji Subhas University of Technology (NSUT),
-              graduating in 2028.
+              undergraduate at Netaji Subhas University of Technology (NSUT).
             </p>
             <p>
-              I enjoy building software that solves real problems, with a
-              particular interest in backend engineering, system design, and
-              performance-critical systems. My experience spans the complete
-              software development lifecycle, from designing APIs and data
-              models to developing, testing, and deploying production
-              applications.
+              I enjoy building software and understanding how systems work under
+              the hood. My interests lie in backend engineering, distributed
+              systems, concurrency, and performance optimization.{" "}
             </p>
             <p>
-              Through my professional engagements with UpMentor and GenZFit,
-              I&apos;ve worked on transactional payment systems, subscription
-              management, cross-platform applications, and real-time services.
-              Working alongside experienced engineers has strengthened my
-              understanding of reliability, maintainability, and the trade-offs
-              involved in building software for real users.
+              Through my work with UpMentor and GenZFit, I&apos;ve gained
+              hands-on experience building production applications, designing
+              backend architectures, and solving challenges around payments,
+              data consistency, and real-time communication.{" "}
             </p>
             <p>
-              Beyond professional work, I enjoy exploring the fundamentals of
-              systems engineering. I&apos;ve worked on Hyve, a hostel management
-              platform adopted by 800+ university students, and built Matchloop,
-              a high-throughput concurrent matching engine in Go. I&apos;m
-              especially interested in concurrency, distributed systems, database
-              architecture, and performance optimization.
+              Outside of professional work, I enjoy experimenting with new
+              technologies and building projects that challenge my engineering
+              skills. From developing a campus platform used by 800+ students to
+              benchmarking a high-throughput matching engine in Go, I enjoy
+              turning ideas into working software.{" "}
             </p>
             <p>
-              I&apos;m currently based in India and open to software engineering
-              internships, remote opportunities, and freelance or contract
-              engagements where I can contribute meaningfully and continue
-              growing as an engineer.
+              I&apos;m always looking for opportunities to solve interesting
+              problems, collaborate with talented engineers, and grow as a
+              software engineer.{" "}
             </p>
           </div>
           <AnimateOnScroll>

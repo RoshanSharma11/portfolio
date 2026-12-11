@@ -32,22 +32,21 @@ export default function HeroSection() {
         <h1 className="animate-hero text-3xl sm:text-4xl md:text-5xl font-semibold mb-3">
           Hi, I&apos;m Roshan Sharma.
         </h1>
-        <p className="animate-hero animate-hero-delay-1 text-lg sm:text-xl font-medium text-zinc-100 mb-1">
+        <p className="animate-hero animate-hero-delay-1 text-lg sm:text-xl font-medium text-zinc-100 mb-6">
           Software Engineer
         </p>
-        <p className="animate-hero animate-hero-delay-1 text-sm sm:text-base text-zinc-300 mb-6">
+        {/* <p className="animate-hero animate-hero-delay-1 text-sm sm:text-base text-zinc-300 mb-6">
           Backend Engineering · Systems Design · Product Engineering
-        </p>
+        </p> */}
         <p className="animate-hero animate-hero-delay-2 text-base sm:text-lg text-zinc-300 leading-relaxed mb-4 max-w-3xl">
-          I build reliable software, from transactional backend systems and
-          real-time applications to production web and mobile platforms. I&apos;m
-          particularly interested in system design, concurrency, and engineering
-          products that perform well beyond the prototype stage.
+          I build software that solves real problems, with a focus on backend
+          engineering, system design, and high-performance applications. My
+          experience ranges from shipping production web and mobile platforms to
+          building concurrent systems in Go.{" "}
         </p>
         <p className="animate-hero animate-hero-delay-2 text-base sm:text-lg text-zinc-300 leading-relaxed mb-8 max-w-3xl">
-          Computer Science undergraduate at NSUT, graduating in 2028. Open to
-          software engineering internships and select freelance and contract
-          opportunities.
+          Currently pursuing Computer Science at NSUT. Open to software
+          engineering internships and contract opportunities.{" "}
         </p>
         <div className="animate-hero animate-hero-delay-3 flex flex-wrap items-center gap-3">
           <Link
