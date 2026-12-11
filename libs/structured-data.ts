@@ -1,5 +1,7 @@
-import type { Project } from "@/constants/projects";
+import { projects, type Project } from "@/constants/projects";
 import type { FaqItem } from "@/constants/faq";
+
+export const notableProjects = projects.slice(0, 5);
 
 const baseUrl = "https://roshansharma.net";
 
@@ -17,7 +19,7 @@ export const personSchema = {
   ],
   image: `${baseUrl}/profile.jpeg`,
   description:
-    "Software Developer specializing in scalable backend architecture, system design, and production-ready web platforms. Available for remote and freelance software engineering work.",
+    "Software Developer. Notable production work includes UpMentor, GenZFit, Hyve, Matchloop, and Tool Snitch. Available for remote and freelance software engineering work.",
   knowsAbout: [
     "Software Development",
     "Backend Architecture",
@@ -132,6 +134,20 @@ export const faqSchema = (items: FaqItem[]) => ({
     },
   })),
 });
+
+export const notableProjectsSchema = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  name: "Notable projects by Roshan Sharma",
+  numberOfItems: notableProjects.length,
+  itemListElement: notableProjects.map((project, index) => ({
+    "@type": "ListItem",
+    position: index + 1,
+    name: project.title,
+    url: `${baseUrl}/projects/${project.id}`,
+    description: project.description,
+  })),
+};
 
 export const projectSchema = (project: Project) => ({
   "@context": "https://schema.org",

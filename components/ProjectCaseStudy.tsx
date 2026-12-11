@@ -8,6 +8,7 @@ import ProjectLiveLink from "@/components/ProjectLiveLink";
 import { getShortName } from "@/libs/project-themes";
 import { getAdjacentProjects } from "@/libs/projects";
 import { hasLiveLink } from "@/libs/project-links";
+import { cn } from "@/libs/utils";
 import ProjectsCta from "@/components/ProjectsCta";
 
 interface ProjectCaseStudyProps {
@@ -42,15 +43,33 @@ export default function ProjectCaseStudy({ project }: ProjectCaseStudyProps) {
 
           <AnimateOnScroll delay={200} variant="scale-in">
             <div className="relative mx-auto w-full max-w-2xl lg:mx-0 lg:max-w-none">
-              <div className="relative aspect-16/10 overflow-hidden rounded-xl border border-zinc-800/70 bg-zinc-950 ring-1 ring-white/5">
-                <Image
-                  src={project.image}
-                  alt={`${project.title} project screenshot`}
-                  fill
-                  sizes="(max-width: 1024px) 672px, 520px"
-                  className="object-cover object-top"
-                  priority
-                />
+              <div
+                className={cn(
+                  "relative overflow-hidden rounded-xl border border-zinc-800/70 bg-zinc-950 ring-1 ring-white/5",
+                  project.imageFit === "contain" ? "aspect-video" : "aspect-16/10"
+                )}
+              >
+                {project.imageFit === "contain" ? (
+                  <div className="absolute inset-[7%]">
+                    <Image
+                      src={project.image}
+                      alt={`${project.title} project screenshot`}
+                      fill
+                      sizes="(max-width: 1024px) 672px, 520px"
+                      className="object-contain"
+                      priority
+                    />
+                  </div>
+                ) : (
+                  <Image
+                    src={project.image}
+                    alt={`${project.title} project screenshot`}
+                    fill
+                    sizes="(max-width: 1024px) 672px, 520px"
+                    className="object-cover object-top"
+                    priority
+                  />
+                )}
               </div>
             </div>
           </AnimateOnScroll>

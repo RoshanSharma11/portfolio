@@ -10,6 +10,11 @@ export const faqItems: FaqItem[] = [
       "I build full-stack web platforms, backend services and APIs, real-time systems, and mobile applications. My focus is production-ready software — clean architecture, reliable data models, and systems that scale from MVP to real users.",
   },
   {
+    question: "What are your notable projects?",
+    answer:
+      "UpMentor, a mentorship marketplace for paid video sessions with verified exam mentors. GenZFit, a production fitness and nutrition app on the App Store and Play Store. Hyve, the NSUT hostel platform used by 800+ students. Matchloop, a high-throughput matching engine in Go. Tool Snitch, a device repair marketplace. Case studies are at roshansharma.net/projects.",
+  },
+  {
     question: "Are you available for freelance or contract work?",
     answer:
       "Yes. I'm open to freelance, contract, and remote software engineering engagements worldwide. I'm based in India (IST) and work comfortably across async and overlapping time zones.",

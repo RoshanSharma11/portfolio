@@ -36,9 +36,17 @@ export default function ProjectsScroll() {
         </div>
 
         <div className="sticky top-24 self-start w-full pt-4">
-          <div className="relative aspect-16/10 w-full overflow-hidden rounded-2xl bg-zinc-900/40 ring-1 ring-white/5">
+          <div
+            className={cn(
+              "relative w-full overflow-hidden rounded-2xl bg-zinc-900/40 ring-1 ring-white/5 transition-[aspect-ratio] duration-500",
+              projects[activeIndex]?.imageFit === "contain"
+                ? "aspect-video"
+                : "aspect-16/10"
+            )}
+          >
             {projects.map((project, index) => {
               const theme = getTheme(index);
+              const contained = project.imageFit === "contain";
 
               return (
                 <div
@@ -51,15 +59,35 @@ export default function ProjectsScroll() {
                   )}
                   aria-hidden={activeIndex !== index}
                 >
-                  <Image
-                    src={project.image}
-                    alt={project.title}
-                    fill
-                    sizes="50vw"
-                    className="object-cover object-top"
-                    priority={index < 2}
+                  {contained ? (
+                    <div className="absolute inset-[8%]">
+                      <Image
+                        src={project.image}
+                        alt={project.title}
+                        fill
+                        sizes="50vw"
+                        className="object-contain"
+                        priority={index < 2}
+                      />
+                    </div>
+                  ) : (
+                    <Image
+                      src={project.image}
+                      alt={project.title}
+                      fill
+                      sizes="50vw"
+                      className="object-cover object-top"
+                      priority={index < 2}
+                    />
+                  )}
+                  <div
+                    className={cn(
+                      "absolute bg-linear-to-t to-transparent",
+                      contained
+                        ? "inset-x-0 bottom-0 h-16 from-zinc-950/75"
+                        : "inset-0 from-zinc-950/60 via-zinc-950/10"
+                    )}
                   />
-                  <div className="absolute inset-0 bg-linear-to-t from-zinc-950/60 via-zinc-950/10 to-transparent" />
                   <div
                     className={cn(
                       "pointer-events-none absolute -top-12 -right-12 h-40 w-40 rounded-full blur-3xl",
@@ -116,17 +144,42 @@ export default function ProjectsScroll() {
                   <div className="min-w-0 flex-1">
                     <Link
                       href={`/projects/${project.id}`}
-                      className="group relative mb-5 block aspect-16/10 overflow-hidden rounded-xl bg-zinc-900/40 ring-1 ring-white/5"
+                      className={cn(
+                        "group relative mb-5 block overflow-hidden rounded-xl bg-zinc-900/40 ring-1 ring-white/5",
+                        project.imageFit === "contain"
+                          ? "aspect-video"
+                          : "aspect-16/10"
+                      )}
                     >
-                      <Image
-                        src={project.image}
-                        alt={project.title}
-                        fill
-                        sizes="100vw"
-                        className="object-cover object-top transition-transform duration-500 group-hover:scale-[1.02]"
-                        priority={index < 2}
+                      {project.imageFit === "contain" ? (
+                        <div className="absolute inset-[8%]">
+                          <Image
+                            src={project.image}
+                            alt={project.title}
+                            fill
+                            sizes="100vw"
+                            className="object-contain"
+                            priority={index < 2}
+                          />
+                        </div>
+                      ) : (
+                        <Image
+                          src={project.image}
+                          alt={project.title}
+                          fill
+                          sizes="100vw"
+                          className="object-cover object-top transition-transform duration-500 group-hover:scale-[1.02]"
+                          priority={index < 2}
+                        />
+                      )}
+                      <div
+                        className={cn(
+                          "absolute bg-linear-to-t to-transparent",
+                          project.imageFit === "contain"
+                            ? "inset-x-0 bottom-0 h-14 from-zinc-950/70"
+                            : "inset-0 from-zinc-950/50 via-transparent"
+                        )}
                       />
-                      <div className="absolute inset-0 bg-linear-to-t from-zinc-950/50 via-transparent to-transparent" />
                       <span
                         className={cn(
                           "absolute bottom-4 left-4 inline-block rounded-lg px-2.5 py-1 text-xs font-semibold text-white",

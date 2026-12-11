@@ -10,14 +10,16 @@ import { breadcrumbSchema } from "@/libs/structured-data";
 export const metadata: Metadata = {
   title: "Projects — Software Development, Backend & Systems Engineering",
   description:
-    "Explore software engineering projects by Roshan Sharma — high-performance backends, web platforms, real-time collaboration tools, and scalable system design.",
+    "Projects by Roshan Sharma, led by UpMentor, GenZFit, Hyve, Matchloop, and Tool Snitch — production marketplaces, mobile apps, a campus platform, and high-performance backends.",
   keywords: [
     "Roshan Sharma Projects",
+    "UpMentor",
+    "GenZFit",
+    "Hyve",
+    "Matchloop",
+    "Tool Snitch",
     "Software Developer Portfolio",
-    "Backend Engineering Projects",
-    "System Design Projects",
     "Software Engineering Case Studies",
-    "React Next.js Projects",
   ],
   alternates: {
     canonical: "https://roshansharma.net/projects",
@@ -25,7 +27,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Projects — Roshan Sharma",
     description:
-      "A collection of software development, backend, and systems engineering projects showcasing production-ready software.",
+      "Notable projects by Roshan Sharma: UpMentor, GenZFit, Hyve, Matchloop, and Tool Snitch.",
     url: "https://roshansharma.net/projects",
   },
 };

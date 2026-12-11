@@ -25,11 +25,11 @@ Roshan Sharma builds production-ready web platforms, backend services, mobile ap
 
 ## Notable Projects
 
-- Matchloop — high-performance matching engine (Go): https://roshansharma.net/projects/matchloop
-- Storm — real-time collaborative brainstorming (Next.js): https://roshansharma.net/projects/storm
-- ASR Interior — multi-role e-commerce platform: https://roshansharma.net/projects/asr-interior
-- Recall.Ai — AI chat summarization Chrome extension: https://roshansharma.net/projects/recall-ai
-- Scalable Leaderboard System (Go): https://roshansharma.net/projects/scalable-leaderboard
+- UpMentor — mentorship marketplace for paid 30-minute video sessions with verified exam mentors (Next.js, Expo, Supabase, Razorpay, LiveKit): https://roshansharma.net/projects/upmentor — https://www.upmentor.co.in/
+- GenZFit — production fitness and nutrition app with dietitian chat and subscriptions (React Native, Firebase, Supabase): https://roshansharma.net/projects/genzfit — https://apps.apple.com/us/app/genzfit/id6761322807 — https://play.google.com/store/apps/details?id=com.genzfit.app
+- Hyve — NSUT hostel platform used by 800+ students for complaints, mess menus, meal ratings, and notices (Next.js PWA): https://roshansharma.net/projects/hyve — https://hyvensut.com/
+- Matchloop — high-performance matching engine (Go): https://roshansharma.net/projects/matchloop — https://matchloop.roshansharma.net/
+- Tool Snitch — device repair marketplace (Next.js, Node.js): https://roshansharma.net/projects/toolsnitch — https://www.toolsnitch.com/
 
 ## Contact
 

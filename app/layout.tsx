@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
-import { personSchema, websiteSchema, professionalServiceSchema } from "@/libs/structured-data";
+import { personSchema, websiteSchema, professionalServiceSchema, notableProjectsSchema } from "@/libs/structured-data";
 import { Analytics } from "@vercel/analytics/next";
 import SiteBackground from "@/components/SiteBackground";
 
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     default: 'Roshan Sharma - Software Developer | Hire Expert Developer',
     template: '%s | Roshan Sharma',
   },
-  description: 'Roshan Sharma — Software Developer specializing in scalable backend architecture, system design, and production-ready web platforms. Expert in Python, TypeScript, Go, Node.js, React, and Next.js. Available for remote and freelance software engineering work.',
+  description: 'Roshan Sharma — Software Developer. Production work includes UpMentor, GenZFit, Hyve, Matchloop, and Tool Snitch. Expert in TypeScript, React, Next.js, React Native, Go, and Node.js. Available for remote and freelance software engineering work.',
   keywords: [
     'Roshan Sharma',
     'Software Developer',
@@ -32,6 +32,11 @@ export const metadata: Metadata = {
     'Node.js Developer',
     'React Developer',
     'Next.js Developer',
+    'UpMentor',
+    'GenZFit',
+    'Hyve',
+    'Matchloop',
+    'Tool Snitch',
     'System Design',
     'Scalable Architecture',
     'Distributed Systems',
@@ -55,7 +60,7 @@ export const metadata: Metadata = {
     locale: 'en_US',
     url: 'https://roshansharma.net',
     title: 'Roshan Sharma - Software Developer | Hire Expert Developer',
-    description: 'Software Developer specializing in scalable backend architecture, system design, and production-ready web platforms. Available for remote and freelance work.',
+    description: 'Software Developer. Notable work includes UpMentor, GenZFit, Hyve, Matchloop, and Tool Snitch. Available for remote and freelance work.',
     siteName: 'Roshan Sharma Portfolio',
     images: [
       {
@@ -69,7 +74,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Roshan Sharma - Software Developer | Hire Expert Developer',
-    description: 'Software Developer specializing in scalable backend architecture, system design, and production-ready web platforms. Available for remote and freelance work.',
+    description: 'Software Developer. Notable work includes UpMentor, GenZFit, Hyve, Matchloop, and Tool Snitch. Available for remote and freelance work.',
     creator: '@RoshanS25033',
     images: ['/og-image.png'],
   },
@@ -106,6 +111,10 @@ export default function RootLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(professionalServiceSchema) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(notableProjectsSchema) }}
         />
       </head>
       <body

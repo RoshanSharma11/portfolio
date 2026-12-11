@@ -3,11 +3,13 @@ import { getAllProjectIds } from '@/libs/projects';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://roshansharma.net';
-  const projectPages = getAllProjectIds().map((id) => ({
+  const projectIds = getAllProjectIds();
+  const notableIds = new Set(projectIds.slice(0, 5));
+  const projectPages = projectIds.map((id) => ({
     url: `${baseUrl}/projects/${id}`,
     lastModified: new Date(),
     changeFrequency: 'monthly' as const,
-    priority: 0.7,
+    priority: notableIds.has(id) ? 0.8 : 0.7,
   }));
 
   return [

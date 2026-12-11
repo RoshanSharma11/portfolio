@@ -2,24 +2,23 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'Projects by Roshan Sharma - Software Development Portfolio',
-  description: 'Explore projects by Roshan Sharma showcasing expertise in software development, system design, scalable applications, and production-ready platforms. View real-world software engineering work.',
+  description: 'Projects by Roshan Sharma, led by UpMentor, GenZFit, Hyve, Matchloop, and Tool Snitch — production marketplaces, mobile apps, a campus platform, and high-performance backends.',
   keywords: [
     'Roshan Sharma Projects',
+    'UpMentor',
+    'GenZFit',
+    'Hyve',
+    'Matchloop',
+    'Tool Snitch',
     'Software Developer Portfolio',
-    'Software Engineering Projects',
-    'React Projects',
-    'Next.js Projects',
-    'Python Projects',
-    'Backend Projects',
-    'System Design Projects',
-    'Web Development Portfolio',
+    'Software Engineering Case Studies',
   ],
   alternates: {
     canonical: 'https://roshansharma.net/projects',
   },
   openGraph: {
     title: 'Projects by Roshan Sharma - Software Development Portfolio',
-    description: 'Explore projects by Roshan Sharma showcasing expertise in software development, system design, and scalable applications.',
+    description: 'Notable projects by Roshan Sharma: UpMentor, GenZFit, Hyve, Matchloop, and Tool Snitch.',
     url: 'https://roshansharma.net/projects',
   },
 };
