@@ -7,72 +7,79 @@ import { experienceData, educationData } from "@/constants/about";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: 'About Roshan Sharma - Software Developer Experience & Background',
-  description: 'Learn about Roshan Sharma - Software Developer with expertise in system design, scalable backend architecture, and production-ready web platforms. View experience, education, and technical background.',
+  title: "About",
+  description:
+    "Roshan Sharma is a software engineer and Computer Science undergraduate at NSUT. Experience includes UpMentor, GenZFit, Hyve, and Matchloop. Open to internships and select contract work.",
   keywords: [
-    'About Roshan Sharma',
-    'Software Developer Bio',
-    'Software Engineer Experience',
-    'Backend Developer Background',
-    'System Design Expert',
-    'Roshan Sharma Experience',
-    'Roshan Sharma Education',
+    "About Roshan Sharma",
+    "Software Engineer",
+    "NSUT",
+    "Backend Engineering",
+    "System Design",
+    "Roshan Sharma Experience",
+    "Roshan Sharma Education",
   ],
   alternates: {
-    canonical: 'https://roshansharma.net/about',
+    canonical: "https://roshansharma.net/about",
   },
   openGraph: {
-    title: 'About Roshan Sharma - Software Developer Experience & Background',
-    description: 'Learn about Roshan Sharma - Software Developer with expertise in system design, scalable backend architecture, and production-ready web platforms.',
-    url: 'https://roshansharma.net/about',
+    title: "About Roshan Sharma — Software Engineer",
+    description:
+      "Software engineer and Computer Science undergraduate at NSUT, graduating in 2028. Experience with transactional backends, real-time systems, and production platforms.",
+    url: "https://roshansharma.net/about",
   },
 };
 
 export default function About() {
   return (
-    <div className="flex min-h-screen">
+    <div className="flex min-h-screen w-full max-w-[100vw] overflow-x-hidden">
       <Sidebar />
 
-      <main className="ml-0 lg:ml-[270px] flex-1 text-white flex flex-col">
+      <main className="ml-0 lg:ml-[270px] min-w-0 flex-1 text-white flex flex-col">
         <section
           id="about"
           className="min-h-screen px-4 sm:px-8 lg:px-16 py-12 sm:py-20"
         >
           <h1 className="animate-hero text-3xl sm:text-4xl font-semibold mb-8 sm:mb-12">
-            About Roshan Sharma
+            About Me
           </h1>
-          <p className="animate-hero animate-hero-delay-1 text-base sm:text-lg text-zinc-400 leading-relaxed mb-8 sm:mb-12 max-w-4xl">
-            I'm a software developer with a strong focus on system
-            design, scalable backend architecture, and building production-ready
-            web platforms.
-            <br />
-            <br />
-            I enjoy working on problems where engineering quality matters —
-            designing clean APIs, reliable data models, and systems that can
-            handle growth without breaking. My experience spans building
-            end-to-end products: from backend services and databases to modern
-            frontends and performance-optimized user experiences.
-            <br />
-            <br />
-            Over time, I've worked on a variety of ambitious projects including
-            large-scale SaaS platforms, data-intensive applications, developer
-            tools, and startup-grade systems. I’m particularly interested in
-            backend architecture, distributed system fundamentals, and designing
-            systems that are simple, maintainable, and scalable.
-            <br />
-            Beyond writing code, I enjoy thinking deeply about system design
-            trade-offs, performance bottlenecks, and how products evolve from
-            MVPs into robust platforms used by real users.
-            <br />
-            <br />
-            I'm always excited to work on challenging engineering problems,
-            collaborate with strong teams, and build software that has
-            real-world impact.
-            <br />
-            <br />
-            📍 Based in India — open to remote and global software engineering
-            opportunities.
-          </p>
+          <div className="animate-hero animate-hero-delay-1 mb-8 sm:mb-12 max-w-4xl space-y-6 text-base sm:text-lg text-zinc-300 leading-relaxed">
+            <p>
+              I&apos;m Roshan Sharma, a software engineer and Computer Science
+              undergraduate at Netaji Subhas University of Technology (NSUT),
+              graduating in 2028.
+            </p>
+            <p>
+              I enjoy building software that solves real problems, with a
+              particular interest in backend engineering, system design, and
+              performance-critical systems. My experience spans the complete
+              software development lifecycle, from designing APIs and data
+              models to developing, testing, and deploying production
+              applications.
+            </p>
+            <p>
+              Through my professional engagements with UpMentor and GenZFit,
+              I&apos;ve worked on transactional payment systems, subscription
+              management, cross-platform applications, and real-time services.
+              Working alongside experienced engineers has strengthened my
+              understanding of reliability, maintainability, and the trade-offs
+              involved in building software for real users.
+            </p>
+            <p>
+              Beyond professional work, I enjoy exploring the fundamentals of
+              systems engineering. I&apos;ve worked on Hyve, a hostel management
+              platform adopted by 800+ university students, and built Matchloop,
+              a high-throughput concurrent matching engine in Go. I&apos;m
+              especially interested in concurrency, distributed systems, database
+              architecture, and performance optimization.
+            </p>
+            <p>
+              I&apos;m currently based in India and open to software engineering
+              internships, remote opportunities, and freelance or contract
+              engagements where I can contribute meaningfully and continue
+              growing as an engineer.
+            </p>
+          </div>
           <AnimateOnScroll>
             <div className="flex items-center gap-8 mb-16">
               <div className="flex-1 h-px bg-linear-to-r from-zinc-800 to-transparent" />

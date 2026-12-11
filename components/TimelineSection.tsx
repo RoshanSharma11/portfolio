@@ -9,6 +9,7 @@ interface TimelineItem {
   highlightColor: string;
   description: string;
   detailedDescription?: string;
+  details?: string[];
   date?: string;
   isActive?: boolean;
 }
@@ -62,17 +63,18 @@ export default function TimelineSection({ title, items, icon: Icon }: TimelineSe
                     <h4 className="text-lg sm:text-lg font-medium text-white mb-1.5">
                       {item.title} - <span className={item.highlightColor}>{item.highlight}</span>
                     </h4>
-                    {item.detailedDescription ? (
+                    {item.detailedDescription || item.details?.length ? (
                       <ExpandableDescription
                         description={item.description}
                         detailedDescription={item.detailedDescription}
+                        details={item.details}
                       />
                     ) : (
-                      <p className="text-zinc-400 text-sm sm:text-base">{item.description}</p>
+                      <p className="text-zinc-300 text-sm sm:text-base">{item.description}</p>
                     )}
                   </div>
                   {item.date && (
-                    <div className="text-zinc-500 text-sm sm:text-base whitespace-nowrap sm:text-right">
+                    <div className="text-zinc-400 text-sm sm:text-base whitespace-nowrap sm:text-right">
                       {item.date}
                     </div>
                   )}

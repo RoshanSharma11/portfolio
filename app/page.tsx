@@ -7,10 +7,10 @@ import SiteFooter from "@/components/SiteFooter";
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen">
+    <div className="flex min-h-screen w-full max-w-[100vw] overflow-x-hidden">
       <Sidebar />
       
-      <main className="ml-0 lg:ml-[270px] flex-1 text-white flex flex-col">
+      <main className="ml-0 lg:ml-[270px] min-w-0 flex-1 text-white flex flex-col">
         <HeroSection />
         <RecentProjects />
         <SkillsSection />

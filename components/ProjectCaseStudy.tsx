@@ -26,7 +26,7 @@ export default function ProjectCaseStudy({ project }: ProjectCaseStudyProps) {
           <span className="inline-block rounded-md border border-blue-500/20 bg-blue-500/10 px-2.5 py-1 text-xs font-medium text-blue-400">
             {project.category}
           </span>
-          <span className="text-xs font-medium uppercase tracking-[0.2em] text-zinc-600">
+          <span className="text-xs font-medium uppercase tracking-[0.2em] text-zinc-400">
             Case Study
           </span>
         </div>
@@ -36,7 +36,7 @@ export default function ProjectCaseStudy({ project }: ProjectCaseStudyProps) {
             <h1 className="animate-hero animate-hero-delay-1 mb-4 max-w-2xl text-3xl font-semibold tracking-tight sm:text-4xl lg:text-[42px]">
               {shortName}
             </h1>
-            <p className="animate-hero animate-hero-delay-2 max-w-xl text-base leading-relaxed text-zinc-400 sm:text-lg">
+            <p className="animate-hero animate-hero-delay-2 max-w-xl text-base leading-relaxed text-zinc-300 sm:text-lg">
               {project.description}
             </p>
           </div>

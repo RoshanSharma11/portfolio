@@ -14,6 +14,11 @@ const nextConfig: NextConfig = {
         destination: "/resume.pdf",
         permanent: true,
       },
+      {
+        source: "/resume-v3.pdf",
+        destination: "/resume.pdf",
+        permanent: true,
+      },
     ];
   },
   images: {

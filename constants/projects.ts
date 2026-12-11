@@ -22,7 +22,7 @@ export const projects: Project[] = [
   {
     id: "upmentor",
     title: "UpMentor — Mentorship Marketplace",
-    category: "Marketplace / Full-Stack",
+    category: "Transactional Systems",
     description:
       "A production mentorship marketplace where students book verified JEE, NEET, CAT, CLAT, and UPSC mentors for paid 30-minute video sessions.",
     longDescription:
@@ -51,25 +51,26 @@ export const projects: Project[] = [
   {
     id: "genzfit",
     title: "GenZFit — Personalized Fitness & Nutrition App",
-    category: "Mobile / Full-Stack",
+    category: "Mobile & Backend",
     description:
-      "A production fitness and nutrition app connecting users with certified dietitians, personalized meal plans, and subscription billing.",
+      "Production nutrition platform with hybrid database architecture and subscription management.",
     longDescription:
-      "GenZFit is a personalized health and nutrition companion built to help users lose weight, gain muscle, or maintain a healthier lifestyle with expert support. As an SDE intern, I built backend and mobile workflows across React Native, Firebase, Cloud Functions, and Supabase — covering OTP authentication, real-time chat with dietitians, role-based access for users and experts, personalized diet plans, progress tracking, and subscription lifecycle management via RevenueCat with Firebase webhooks for both the App Store and Play Store.",
+      "GenZFit is a production nutrition platform on iOS, Android, and web. I architected a hybrid backend that uses Firebase Firestore for real-time operations and Supabase PostgreSQL as the billing ledger, so live product data and subscription state do not share one store. Subscriptions run through Firebase Cloud Functions: Razorpay webhooks are HMAC-verified, activation is idempotent, and the same path covers stacked renewals and offline grants. Chat media uploads survive restarts with a persistent queue, bounded concurrency, and idempotent retries.",
     image: "/projects/genzfit.png",
     highlights: [
-      "Shipped production mobile workflows for dietitian matching, chat, and plan delivery",
-      "Implemented OTP authentication and role-based access for users and dietitians",
-      "Built real-time chat with photo sharing and subscription-gated expert guidance",
-      "Integrated RevenueCat and Firebase webhooks for App Store and Play Store billing",
-      "Supported personalized diet plans, progress tracking, reminders, and psychologist appointments",
+      "Split real-time operations onto Firebase Firestore and billing onto Supabase PostgreSQL",
+      "Built a serverless subscription engine with HMAC-verified Razorpay webhooks and idempotent activation",
+      "Handled stacked renewals and offline subscription grants without double-applying a payment",
+      "Kept multimedia chat uploads restart-safe with a persistent queue and bounded concurrency",
+      "Shipped the production app on iOS, Android, and web",
     ],
     techStack: [
       "React Native",
       "Firebase",
       "Cloud Functions",
       "Supabase",
-      "RevenueCat",
+      "PostgreSQL",
+      "Razorpay",
       "TypeScript",
     ],
     storeLinks: {
@@ -81,7 +82,7 @@ export const projects: Project[] = [
   {
     id: "hyve",
     title: "Hyve — NSUT Hostel Platform",
-    category: "PWA / Full-Stack",
+    category: "Production Platform",
     description:
       "NSUT’s production hostel platform for complaints, mess menus, meal ratings, and notices, used by 800+ residents and scoped to each hostel’s staff.",
     longDescription:
@@ -108,18 +109,18 @@ export const projects: Project[] = [
   {
     id: "matchloop",
     title: "Matchloop – High-Performance Matching Engine",
-    category: "Backend / Systems Engineering",
+    category: "Backend & Systems",
     description:
-      "A high-throughput concurrent matching engine optimized for low-latency, real-time intent processing.",
+      "High-throughput concurrent matching engine built in Go, benchmarked at 2.5M+ intents/sec.",
     longDescription:
-      "Matchloop is a high-performance concurrent matching engine designed to process millions of intents per second with predictable low-latency behavior. The system is architected around event-driven pipelines and memory-efficient concurrency patterns, achieving sub-millisecond matching latency under sustained load. The project focuses heavily on throughput optimization, tail-latency control, and scalable system design principles used in real-world matching and routing systems.",
+      "Matchloop is a single-owner matching engine in Go. An event loop and channels handle intents without application-level shared mutable state, and hash-based sharding keeps key affinity when the same workload is spread across instances. The numbers on this page are the same benchmark as my resume: matching latency on one engine instance under concurrent load. That run sustained 2.5M+ intents/sec, with P50 between 150 and 180 µs and P99 of approximately 274 µs. Those figures are in-engine match time. They do not include network round-trip, persistence, or time spent waiting in a queue.",
     image: "/projects/matchloop.png",
     highlights: [
-      "Achieved 2.5M intents/sec throughput on a single engine instance",
-      "Maintained P50 latency of 150–180µs and P99 under 9ms under load",
-      "Designed queue-dominated pipelines to avoid compute bottlenecks",
-      "Instrumented GC behavior and allocation patterns for memory optimization",
-      "Built event-driven architecture with predictable tail latency",
+      "Sustained 2.5M+ intents/sec on a single engine instance under concurrent load",
+      "Measured P50 of 150–180 µs and P99 of approximately 274 µs for in-engine matching",
+      "Kept the hot path on a single-owner event loop, with no shared mutable state",
+      "Sharded work by hash with key affinity so extra instances do not change match results",
+      "Profiled allocation and GC so the engine stayed queue-bound rather than compute-bound",
     ],
     techStack: [
       "Go",
@@ -133,13 +134,32 @@ export const projects: Project[] = [
   },
 
   {
+    id: "one-line-one-shot",
+    title: "One Line One Shot — Live Coding Contests",
+    category: "Contest Infrastructure",
+    description:
+      "A containerized contest platform that evaluated code for 500+ concurrent participants across 60+ programming languages.",
+    longDescription:
+      "One Line One Shot ran live coding contests for 500+ concurrent participants. I deployed four containerized services with Docker Compose on Linux. Submissions went through a Judge0 evaluation pipeline that supports 60+ programming languages, caches work in Redis, checks test cases, and synchronizes the leaderboard as results come back. The stack is Node.js, FastAPI, MongoDB, Redis, and Docker.",
+    image: "/projects/one-line-one-shot.png",
+    highlights: [
+      "Deployed 4 containerized services with Docker Compose on Linux for live contests",
+      "Supported 500+ concurrent participants submitting code during events",
+      "Ran a Judge0 evaluation pipeline across 60+ programming languages",
+      "Cached evaluation work in Redis and validated submissions against test cases",
+      "Synchronized the leaderboard automatically as results came in",
+    ],
+    techStack: ["Node.js", "FastAPI", "MongoDB", "Redis", "Docker", "Judge0"],
+  },
+
+  {
     id: "toolsnitch",
     title: "Tool Snitch — Device Repair Marketplace",
     category: "Full-Stack / Marketplace",
     description:
       "A multi-role platform that matches broken devices with nearby repair shops, appointments, carts, and seller workflows.",
     longDescription:
-      "Tool Snitch helps people with broken smartphones, laptops, and other devices find local repair stores and book fixes in a few steps. As a freelance software developer, I built APIs and backend workflows for seller onboarding, appointments, cart management, invoices, and repair order handling in Node.js, and developed user, seller, and admin panel features in Next.js and Tailwind CSS — including authentication, map-based shop discovery, and multi-role access across the platform.",
+      "Tool Snitch helps people with broken smartphones, laptops, and other devices find local repair stores and book fixes in a few steps. I built APIs and backend workflows for seller onboarding, appointments, cart management, invoices, and repair order handling in Node.js, and developed user, seller, and admin panel features in Next.js and Tailwind CSS — including authentication, map-based shop discovery, and multi-role access across the platform.",
     image: "/projects/toolsnitch.png",
     highlights: [
       "Built seller onboarding, appointments, cart, invoice, and repair-order APIs in Node.js",

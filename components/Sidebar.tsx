@@ -148,7 +148,7 @@ export default function Sidebar() {
             >
               <Image
                 src="/profile.jpeg"
-                alt="Roshan Sharma - Software Developer profile picture"
+                alt="Roshan Sharma, software engineer"
                 fill
                 sizes="176px"
                 priority
@@ -158,7 +158,7 @@ export default function Sidebar() {
             <div className="flex items-center gap-2 px-4 py-2 bg-green-500/10 rounded-full">
               <div className="w-2 h-2 bg-green-500 rounded-full"></div>
               <span className="text-green-500 text-sm font-medium">
-                Available for Work
+                Open to Opportunities
               </span>
             </div>
           </div>

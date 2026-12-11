@@ -19,8 +19,8 @@ export default function ProjectsCta() {
           </h2>
 
           <p className="mb-10 max-w-md text-base leading-relaxed text-zinc-400 sm:text-lg">
-            I&apos;m available for freelance projects, contract work, and remote
-            engineering roles.
+            I&apos;m open to software engineering internships, remote roles, and
+            select contract work.
           </p>
 
           <div className="flex flex-col items-center gap-4 sm:flex-row">
@@ -31,12 +31,14 @@ export default function ProjectsCta() {
               Get in Touch
               <ArrowUpRight size={16} />
             </Link>
-            <Link
-              href="/services"
-              className="inline-flex items-center gap-2 rounded-xl border border-zinc-800 px-8 py-3.5 text-sm text-zinc-300 transition-colors hover:border-zinc-700 hover:bg-zinc-950"
+            <a
+              href="/resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 rounded-xl border border-zinc-700 px-8 py-3.5 text-sm text-zinc-100 transition-colors hover:border-zinc-500 hover:bg-zinc-950"
             >
-              View Services
-            </Link>
+              View Resume
+            </a>
           </div>
         </div>
       </section>

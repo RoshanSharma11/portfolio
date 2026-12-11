@@ -7,7 +7,11 @@ import { projects, type Project } from "@/constants/projects";
 import { useScrollSpy } from "@/libs/useScrollSpy";
 import { cn } from "@/libs/utils";
 
-const featuredProjects = [projects[0], projects[1], projects[2]];
+const featuredIds = ["upmentor", "matchloop", "hyve", "genzfit"];
+const featuredProjects = featuredIds.flatMap((id) => {
+  const project = projects.find((entry) => entry.id === id);
+  return project ? [project] : [];
+});
 
 function getShortName(title: string) {
   return title.split(/\s[—–-]\s/)[0].trim();

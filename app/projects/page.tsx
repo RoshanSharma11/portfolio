@@ -8,17 +8,17 @@ import { projects } from "@/constants/projects";
 import { breadcrumbSchema } from "@/libs/structured-data";
 
 export const metadata: Metadata = {
-  title: "Projects — Software Development, Backend & Systems Engineering",
+  title: "Projects",
   description:
-    "Projects by Roshan Sharma, led by UpMentor, GenZFit, Hyve, Matchloop, and Tool Snitch — production marketplaces, mobile apps, a campus platform, and high-performance backends.",
+    "Case studies by Roshan Sharma: UpMentor, Matchloop, Hyve, GenZFit, and One Line One Shot — transactional systems, concurrent backends, and production platforms.",
   keywords: [
     "Roshan Sharma Projects",
     "UpMentor",
-    "GenZFit",
-    "Hyve",
     "Matchloop",
-    "Tool Snitch",
-    "Software Developer Portfolio",
+    "Hyve",
+    "GenZFit",
+    "One Line One Shot",
+    "Software Engineer",
     "Software Engineering Case Studies",
   ],
   alternates: {
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Projects — Roshan Sharma",
     description:
-      "Notable projects by Roshan Sharma: UpMentor, GenZFit, Hyve, Matchloop, and Tool Snitch.",
+      "Case studies by Roshan Sharma: UpMentor, Matchloop, Hyve, GenZFit, and One Line One Shot.",
     url: "https://roshansharma.net/projects",
   },
 };
@@ -48,11 +48,12 @@ export default function ProjectsPage() {
         <h1 className="animate-hero text-3xl sm:text-4xl lg:text-[42px] font-semibold mb-4 tracking-tight">
           Projects by Roshan Sharma
         </h1>
-        <p className="animate-hero animate-hero-delay-1 text-zinc-400 text-base sm:text-lg max-w-3xl leading-relaxed mb-4">
-          A collection of projects showcasing expertise in software development,
-          system design, and building scalable applications.
+        <p className="animate-hero animate-hero-delay-1 text-zinc-300 text-base sm:text-lg max-w-3xl leading-relaxed mb-4">
+          Case studies across transactional systems, concurrent backends, and
+          production platforms. UpMentor, Matchloop, Hyve, GenZFit, and One
+          Line One Shot lead the list.
         </p>
-        <p className="animate-hero animate-hero-delay-2 mb-12 text-sm text-zinc-600">
+        <p className="animate-hero animate-hero-delay-2 mb-12 text-sm text-zinc-400">
           {projects.length} projects · scroll to explore
         </p>
 

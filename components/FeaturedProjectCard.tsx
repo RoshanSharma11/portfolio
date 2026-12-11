@@ -9,11 +9,8 @@ export default function FeaturedProjectCard() {
       <div className="mb-20">
         <div className="mb-10 flex flex-col gap-4 sm:mb-12 sm:flex-row sm:items-end sm:justify-between">
           <div>
-            <p className="mb-3 text-xs font-medium uppercase tracking-[0.2em] text-blue-400">
-              Featured Work
-            </p>
             <h2 className="text-2xl font-semibold tracking-tight sm:text-3xl">
-              Recent Projects
+              Featured Work
             </h2>
           </div>
           <Link

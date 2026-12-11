@@ -1,24 +1,24 @@
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Projects by Roshan Sharma - Software Development Portfolio',
-  description: 'Projects by Roshan Sharma, led by UpMentor, GenZFit, Hyve, Matchloop, and Tool Snitch — production marketplaces, mobile apps, a campus platform, and high-performance backends.',
+  title: 'Projects',
+  description: 'Case studies by Roshan Sharma: UpMentor, Matchloop, Hyve, GenZFit, and One Line One Shot — transactional systems, concurrent backends, and production platforms.',
   keywords: [
     'Roshan Sharma Projects',
     'UpMentor',
-    'GenZFit',
-    'Hyve',
     'Matchloop',
-    'Tool Snitch',
-    'Software Developer Portfolio',
+    'Hyve',
+    'GenZFit',
+    'One Line One Shot',
+    'Software Engineer',
     'Software Engineering Case Studies',
   ],
   alternates: {
     canonical: 'https://roshansharma.net/projects',
   },
   openGraph: {
-    title: 'Projects by Roshan Sharma - Software Development Portfolio',
-    description: 'Notable projects by Roshan Sharma: UpMentor, GenZFit, Hyve, Matchloop, and Tool Snitch.',
+    title: 'Projects — Roshan Sharma',
+    description: 'Case studies by Roshan Sharma: UpMentor, Matchloop, Hyve, GenZFit, and One Line One Shot.',
     url: 'https://roshansharma.net/projects',
   },
 };

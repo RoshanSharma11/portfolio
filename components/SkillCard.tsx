@@ -18,7 +18,7 @@ export default function SkillCard({ skill }: SkillCardProps) {
         />
       </div>
       <h3 className="text-2xl font-semibold mb-2">{skill.name}</h3>
-      <p className="text-zinc-400">{skill.category}</p>
+      <p className="text-sm leading-relaxed text-zinc-300">{skill.category}</p>
     </div>
   );
 }

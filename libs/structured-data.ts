@@ -9,7 +9,7 @@ export const personSchema = {
   "@context": "https://schema.org",
   "@type": "Person",
   name: "Roshan Sharma",
-  jobTitle: "Software Developer",
+  jobTitle: "Software Engineer",
   url: baseUrl,
   sameAs: [
     "https://github.com/RoshanSharma11",
@@ -19,12 +19,12 @@ export const personSchema = {
   ],
   image: `${baseUrl}/profile.jpeg`,
   description:
-    "Software Developer. Notable production work includes UpMentor, GenZFit, Hyve, Matchloop, and Tool Snitch. Available for remote and freelance software engineering work.",
+    "Software engineer and Computer Science undergraduate at NSUT with experience building production applications, transactional backends, concurrent systems, and scalable software.",
   knowsAbout: [
-    "Software Development",
-    "Backend Architecture",
+    "Software Engineering",
+    "Backend Engineering",
     "System Design",
-    "Freelance Software Engineering",
+    "Concurrency",
     "Python",
     "TypeScript",
     "Go",
@@ -50,7 +50,7 @@ export const websiteSchema = {
   name: "Roshan Sharma — Software Engineer",
   url: baseUrl,
   description:
-    "Portfolio and services of Roshan Sharma, Software Developer available for hire and freelance work.",
+    "Portfolio of Roshan Sharma, a software engineer working on backend systems, product engineering, and production software.",
   author: {
     "@type": "Person",
     name: "Roshan Sharma",
@@ -67,11 +67,11 @@ export const professionalServiceSchema = {
   name: "Roshan Sharma — Software Engineering Services",
   url: `${baseUrl}/services`,
   description:
-    "Software engineering, backend architecture, API development, mobile apps, and system design. Remote and freelance engagements worldwide.",
+    "Software engineering across transactional backends, real-time systems, and production web and mobile platforms.",
   provider: {
     "@type": "Person",
     name: "Roshan Sharma",
-    jobTitle: "Software Developer",
+    jobTitle: "Software Engineer",
     url: baseUrl,
   },
   areaServed: "Worldwide",

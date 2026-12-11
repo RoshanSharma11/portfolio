@@ -12,15 +12,12 @@ import { breadcrumbSchema } from "@/libs/structured-data";
 export const metadata: Metadata = {
   title: "Software Engineering Services - Web, Backend & Mobile",
   description:
-    "Hire Roshan Sharma for web development, backend APIs, mobile apps, and system design. Remote software developer available for freelance and contract work.",
+    "Software engineering work by Roshan Sharma: transactional backends, production web and mobile platforms, and system design.",
   keywords: [
-    "Software Engineering Services",
-    "Hire Software Developer",
-    "Freelance Software Engineer",
-    "Remote Software Developer",
-    "Backend Developer for Hire",
-    "Web Application Development",
-    "Roshan Sharma Services",
+    "Software Engineering",
+    "Backend Engineering",
+    "System Design",
+    "Roshan Sharma",
   ],
   alternates: {
     canonical: "https://roshansharma.net/services",
@@ -28,7 +25,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Software Engineering Services — Roshan Sharma",
     description:
-      "Web platforms, backend APIs, mobile apps, and system design. Remote and freelance software engineering.",
+      "Transactional backends, production web and mobile platforms, and system design.",
     url: "https://roshansharma.net/services",
   },
 };
@@ -49,10 +46,10 @@ export default function ServicesPage() {
         <h1 className="animate-hero text-3xl sm:text-4xl lg:text-[42px] font-semibold mb-4 tracking-tight">
           Software Engineering Services
         </h1>
-        <p className="animate-hero animate-hero-delay-1 text-zinc-400 text-base sm:text-lg max-w-3xl leading-relaxed mb-12">
-          I help teams and founders ship production-ready software, from MVPs to
-          scalable platforms. Available for remote engineering roles, freelance
-          projects, and contract engagements.
+        <p className="animate-hero animate-hero-delay-1 text-zinc-300 text-base sm:text-lg max-w-3xl leading-relaxed mb-12">
+          I build transactional backends, real-time applications, and production
+          web and mobile platforms. I&apos;m open to internships, remote roles,
+          and select contract engagements.
         </p>
 
         <div className="mb-20 border-t border-zinc-800/70">
@@ -72,10 +69,10 @@ export default function ServicesPage() {
                 </h2>
               </div>
               <div>
-                <p className="text-md text-zinc-400 leading-relaxed mb-3">
+                <p className="text-md text-zinc-300 leading-relaxed mb-3">
                   {service.description}
                 </p>
-                <p className="text-sm text-zinc-600 leading-relaxed">
+                <p className="text-sm text-zinc-400 leading-relaxed">
                   {service.highlights.join(" · ")}
                 </p>
               </div>

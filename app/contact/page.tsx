@@ -9,13 +9,13 @@ import JsonLd from "@/components/JsonLd";
 import { breadcrumbSchema } from "@/libs/structured-data";
 
 export const metadata: Metadata = {
-  title: "Contact Roshan Sharma — Hire a Software Engineer",
+  title: "Contact",
   description:
-    "Get in touch with Roshan Sharma for software engineering projects, freelance work, or remote contract roles. Based in India, working worldwide.",
+    "Contact Roshan Sharma, a software engineer and Computer Science undergraduate at NSUT, about internships, remote roles, and select contract work.",
   keywords: [
     "Contact Roshan Sharma",
-    "Hire Software Engineer",
-    "Freelance Developer Contact",
+    "Software Engineer",
+    "NSUT",
     "Remote Software Engineer",
   ],
   alternates: {
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Contact Roshan Sharma",
     description:
-      "Reach out for software engineering projects, freelance work, or remote contract roles.",
+      "Open to software engineering internships, remote roles, and select contract work.",
     url: "https://roshansharma.net/contact",
   },
 };
@@ -66,9 +66,9 @@ export default function ContactPage() {
               <h1 className="animate-hero text-3xl sm:text-4xl font-semibold mb-4 tracking-tight">
                 Contact Roshan Sharma
               </h1>
-              <p className="animate-hero animate-hero-delay-1 text-zinc-400 text-base sm:text-lg leading-relaxed">
-                Whether you need a software developer for a product build, backend
-                architecture help, or a freelance contract — send a message and
+              <p className="animate-hero animate-hero-delay-1 text-zinc-300 text-base sm:text-lg leading-relaxed">
+                I&apos;m open to software engineering internships, remote roles,
+                and select freelance or contract work. Send a message and
                 I&apos;ll respond within 1–2 business days.
               </p>
             </div>
@@ -85,7 +85,7 @@ export default function ContactPage() {
                     </span>
                   </div>
                   <p className="text-sm font-medium text-zinc-200 leading-snug">
-                    Open for remote and freelance work
+                    Open to Opportunities
                   </p>
                 </div>
 

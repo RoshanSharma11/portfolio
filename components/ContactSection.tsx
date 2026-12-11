@@ -19,7 +19,7 @@ export default function ContactSection() {
           </AnimateOnScroll>
           <AnimateOnScroll delay={120}>
             <p className="text-base sm:text-lg lg:text-xl text-zinc-400 mb-8 sm:mb-12">
-              Open to remote software engineering roles and freelance projects
+              Open to internships, remote roles, and select contract work
             </p>
           </AnimateOnScroll>
           <AnimateOnScroll delay={240}>

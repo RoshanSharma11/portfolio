@@ -288,7 +288,7 @@ function ProjectPanel({
         <Link href={href} className="group block">
           <p
             className={cn(
-              "leading-relaxed text-zinc-400 transition-colors group-hover:text-zinc-300",
+              "leading-relaxed text-zinc-300 transition-colors group-hover:text-zinc-100",
               compact ? "mb-4 text-sm" : "mb-5 max-w-lg text-base"
             )}
           >

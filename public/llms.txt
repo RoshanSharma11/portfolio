@@ -1,35 +1,36 @@
-# Roshan Sharma — Software Developer
+# Roshan Sharma — Software Engineer
 
-> Portfolio and professional site for Roshan Sharma, a software developer based in India, available for remote and freelance software engineering work worldwide.
+> Software engineer and Computer Science undergraduate at NSUT (graduating 2028), working on backend engineering, systems design, and product engineering. Based in India. Open to software engineering internships, remote roles, and select freelance or contract work.
 
 ## About
 
-Roshan Sharma builds production-ready web platforms, backend services, mobile applications, and performance-critical systems. Specializations include Python, TypeScript, Go, Node.js, React, Next.js, system design, and scalable backend architecture.
+Roshan Sharma builds reliable software, from transactional backend systems and real-time applications to production web and mobile platforms. Interests include system design, concurrency, distributed systems, database architecture, and performance optimization.
 
 ## Key Pages
 
 - Home: https://roshansharma.net/
 - About: https://roshansharma.net/about
-- Services: https://roshansharma.net/services
 - Projects: https://roshansharma.net/projects
 - FAQ: https://roshansharma.net/faq
 - Contact: https://roshansharma.net/contact
 - Resume: https://roshansharma.net/resume.pdf
 
-## Services
+## Experience
 
-- Full-stack web platform development (Next.js, React, Node.js)
-- Backend and API development (Python, Go, Node.js)
-- Mobile app development (React Native, Firebase, Supabase)
-- System design and scalable architecture
+- UpMentor (Aug 2026 – Nov 2026), Software Engineer (Contract): cross-platform mentorship marketplace with concurrency-safe checkout, Razorpay payments, and LiveKit video consultations.
+- GenZFit (Sep 2025 – Feb 2026), Software Engineer (Contract): hybrid backend, serverless subscription management, and real-time communication for a production nutrition platform.
+
+## Education
+
+- B.Tech in Computer Science and Engineering, Netaji Subhas University of Technology, expected 2028, CGPA 8.39/10.
 
 ## Notable Projects
 
-- UpMentor — mentorship marketplace for paid 30-minute video sessions with verified exam mentors (Next.js, Expo, Supabase, Razorpay, LiveKit): https://roshansharma.net/projects/upmentor — https://www.upmentor.co.in/
-- GenZFit — production fitness and nutrition app with dietitian chat and subscriptions (React Native, Firebase, Supabase): https://roshansharma.net/projects/genzfit — https://apps.apple.com/us/app/genzfit/id6761322807 — https://play.google.com/store/apps/details?id=com.genzfit.app
-- Hyve — NSUT hostel platform used by 800+ students for complaints, mess menus, meal ratings, and notices (Next.js PWA): https://roshansharma.net/projects/hyve — https://hyvensut.com/
-- Matchloop — high-performance matching engine (Go): https://roshansharma.net/projects/matchloop — https://matchloop.roshansharma.net/
-- Tool Snitch — device repair marketplace (Next.js, Node.js): https://roshansharma.net/projects/toolsnitch — https://www.toolsnitch.com/
+- UpMentor — transactional mentorship marketplace (Next.js, React Native, Supabase, Razorpay, LiveKit): https://roshansharma.net/projects/upmentor — https://www.upmentor.co.in/
+- Matchloop — Go matching engine, 2.5M+ intents/sec, P50 150–180 µs, P99 approximately 274 µs in-engine matching latency: https://roshansharma.net/projects/matchloop — https://matchloop.roshansharma.net/
+- Hyve — NSUT hostel platform used by 800+ students: https://roshansharma.net/projects/hyve — https://hyvensut.com/
+- GenZFit — production nutrition platform with hybrid database architecture: https://roshansharma.net/projects/genzfit
+- One Line One Shot — contest platform for 500+ concurrent participants, 60+ languages, Judge0: https://roshansharma.net/projects/one-line-one-shot
 
 ## Contact
 
@@ -40,4 +41,4 @@ Roshan Sharma builds production-ready web platforms, backend services, mobile ap
 
 ## Availability
 
-Open to remote software engineering roles, freelance projects, and contract work. Based in India (IST), working with global teams.
+Open to software engineering internships, remote opportunities, and select freelance or contract engagements. Based in India.
